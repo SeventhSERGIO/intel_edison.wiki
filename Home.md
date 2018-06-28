@@ -25,5 +25,7 @@
 
 `gcc -L/home/root/paho.mqtt.c/build/output mqtt_asynchronous_pub.c -lpaho-mqtt3c -o mqtt_asynchronous_pub`
 
+**Publish A0 with mraa**
+
 ### The Python client can be downloaded and installed from PyPI using the pip tool:
 `pip install paho-mqtt`
