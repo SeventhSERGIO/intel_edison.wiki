@@ -28,3 +28,5 @@
 `mosquitto_sub -h 192.168.1.89 -p 1993 -t test`
 ***
 `mosquitto_pub -h 192.168.1.89 -p 1993 -t test -m "Hello Communications Learners!"`
+
+`sudo kill mosquitto`
