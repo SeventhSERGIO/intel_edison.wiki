@@ -2,6 +2,7 @@
 `git clone https://github.com/SeventhSERGIO/intel_edison.git`
 ## MQTT
 ![](https://github.com/SeventhSERGIO/intel_edison/blob/master/img/MQTT.png)
+https://ricveal.com/blog/primeros-pasos-mqtt/
 ### Updating the MQTT* C client library on the Intel® Edison board
 ` opkg install coreutils`
 
