@@ -29,3 +29,11 @@
 
 ### The Python client can be downloaded and installed from PyPI using the pip tool:
 `pip install paho-mqtt`
+
+**Subscribe**
+
+`python sub.py`
+
+**Publish**
+
+`python mqtt_pub.py`
