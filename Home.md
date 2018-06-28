@@ -43,3 +43,6 @@
 `python rele_mqtt.py`
 
 **Subscribe - LCD**
+
+## Mqtt Dashboard
+![](https://github.com/SeventhSERGIO/intel_edison/blob/master/img/dash.jpeg)
