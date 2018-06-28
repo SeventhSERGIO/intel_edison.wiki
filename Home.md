@@ -2,8 +2,6 @@
 `git clone https://github.com/SeventhSERGIO/intel_edison.git`
 ## MQTT
 ![](https://github.com/SeventhSERGIO/intel_edison/blob/master/img/MQTT.png)
-### The Python client can be downloaded and installed from PyPI using the pip tool:
-`pip install paho-mqtt`
 ### Updating the MQTT* C client library on the Intel® Edison board
 ` opkg install coreutils`
 
@@ -16,3 +14,8 @@
  `cd paho.mqtt.c`
 
  `export prefix=/usr; make install`
+
+### Compile a mqtt program
+`gcc -L/home/root/paho.mqtt.c/build/output mqtt_asynchronous_sub.c -lpaho-mqtt3c -o mqtt_asynchronous_sub`
+### The Python client can be downloaded and installed from PyPI using the pip tool:
+`pip install paho-mqtt`
