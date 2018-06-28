@@ -41,3 +41,5 @@
 **Subscribe and toggle a relay**
 
 `python rele_mqtt.py`
+
+**Subscribe - LCD**
