@@ -48,3 +48,4 @@
 ![](https://github.com/SeventhSERGIO/intel_edison/blob/master/img/dash.jpeg)
 ## Home Assistant
 ![](https://github.com/SeventhSERGIO/intel_edison/blob/master/img/home.png)
+http://192.168.1.108:8123
