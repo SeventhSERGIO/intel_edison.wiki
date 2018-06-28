@@ -37,3 +37,7 @@
 **Publish**
 
 `python mqtt_pub.py`
+
+**Subscribe and toggle a relay**
+
+`python rele_mqtt.py`
