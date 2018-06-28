@@ -16,6 +16,13 @@
  `export prefix=/usr; make install`
 
 ### Compile a mqtt program
+
+**Subscribe**
+
 `gcc -L/home/root/paho.mqtt.c/build/output mqtt_asynchronous_sub.c -lpaho-mqtt3c -o mqtt_asynchronous_sub`
+
+**Publish**
+`gcc -L/home/root/paho.mqtt.c/build/output mqtt_asynchronous_pub.c -lpaho-mqtt3c -o mqtt_asynchronous_pub`
+
 ### The Python client can be downloaded and installed from PyPI using the pip tool:
 `pip install paho-mqtt`
